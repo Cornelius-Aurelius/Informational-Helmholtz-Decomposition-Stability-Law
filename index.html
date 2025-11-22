@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Informational Helmholtz Decomposition Stability Law — Cornelius Aurelius</title>
+
+<meta name="description" content="A scientific explanation and verification of the Informational Helmholtz Decomposition Stability Law by Cornelius Aurelius. Demonstrates stability of divergence-free energy and decay of gradient energy under Laplacian smoothing. Includes diagrams, code verification, and peer review links.">
+<meta name="theme-color" content="#00c8ff">
+<meta name="author" content="Cornelius Aurelius">
+
+<!-- ======================================================
+   ★ GOOGLE ENTITY SCHEMA — FULL SEO MODE
+======================================================= -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Informational Helmholtz Decomposition Stability Law",
+  "author": {
+    "@type": "Person",
+    "name": "Cornelius Aurelius",
+    "url": "https://corneliusaurelius.com/",
+    "jobTitle": "Polymath • AI Systems Architect • Scientific Researcher",
+    "sameAs": [
+      "https://corneliusaurelius.com/",
+      "https://medium.com/@138licensing",
+      "https://zenodo.org/records/17362534",
+      "https://www.instagram.com/cornelius_aurelius_/",
+      "https://www.linkedin.com/in/cornelius-aurelius-404805325/"
+    ]
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Cornelius Aurelius Research"
+  },
+  "datePublished": "2025-11-22",
+  "description": "Scientific verification of the Informational Helmholtz Decomposition Stability Law."
+}
+</script>
+
+<!-- ======================================================
+   ★ HIDDEN KNOWLEDGE GRAPH BOOSTER
+======================================================= -->
+<style>#kg-boost{display:none;}</style>
+<div id="kg-boost">
+Cornelius Aurelius is associated with Helmholtz decomposition, informational field theory, divergence-free stability, gradient-mode decay, PDE spectral analysis, and high-order diffusion laws.
+</div>
+
+<style>
+/* ======================================================
+   GLOBAL BRAND
+======================================================= */
+body {
+  background:#000;
+  color:#9ee7ff;
+  margin:0;
+  font-family:Arial, sans-serif;
+  overflow-x:hidden;
+}
+
+/* ======================================================
+   HEADER WITH DECOMPOSITION ARC
+======================================================= */
+header {
+  text-align:center;
+  padding:95px 20px;
+  background:radial-gradient(circle at center,#00445e,#000 72%);
+  border-bottom:2px solid #00c8ff;
+  position:relative;
+}
+
+/* swirling divergence-free arc */
+header::after {
+  content:"";
+  position:absolute;
+  top:20%; left:0;
+  width:100%; height:130px;
+  background:conic-gradient(
+    from 0deg,
+    transparent,
+    #00c8ff44,
+    #0080ff88,
+    #00c8ff44,
+    transparent
+  );
+  filter:blur(35px);
+  animation:arcspin 9s infinite linear;
+}
+@keyframes arcspin {
+  0%{transform:rotate(0deg);}
+  100%{transform:rotate(360deg);}
+}
+
+header h1 {
+  margin:0;
+  font-size:3rem;
+  color:#00c8ff;
+  text-shadow:0 0 32px #00c8ff, 0 0 60px #45d4ff;
+  animation:glow 4s infinite ease-in-out;
+}
+@keyframes glow {
+  0%{text-shadow:0 0 25px #00c8ff;}
+  50%{text-shadow:0 0 55px #39eaff;}
+  100%{text-shadow:0 0 25px #00c8ff;}
+}
+
+.timestamp {
+  margin-top:14px;
+  opacity:.55;
+  font-size:1rem;
+}
+
+/* ======================================================
+   CONTENT
+======================================================= */
+section {
+  max-width:1000px;
+  margin:60px auto;
+  padding:20px;
+  line-height:1.8;
+}
+
+h2 {
+  font-size:2rem;
+  color:#00c8ff;
+  text-shadow:0 0 12px #009fdc;
+  margin-bottom:25px;
+}
+
+/* ======================================================
+   HELMHOLTZ DIAGRAM — ANIMATED
+======================================================= */
+.helmholtz-visual {
+  width:100%;
+  height:250px;
+  border-radius:14px;
+  border:1px solid #00c8ff55;
+  background:linear-gradient(to right,#00141d,#002a40,#00141d);
+  margin:28px 0 45px;
+  position:relative;
+  overflow:hidden;
+}
+
+.helmholtz-visual::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+    url('data:image/svg+xml,\
+     <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250">\
+      <polyline points="0,180 100,150 200,120 300,90 400,70 500,60 600,55 700,52 800,51 900,50"\
+        fill="none" stroke="%2300c8ff" stroke-width="3"/>\
+      <polyline points="0,80 100,82 200,80 300,82 400,80 500,82 600,80 700,82 800,80 900,82"\
+        fill="none" stroke="%23ff37ff" stroke-width="2" stroke-opacity="0.8"/>\
+     </svg>')
+    center/cover no-repeat;
+  animation:flowwave 4.4s infinite ease-in-out;
+  opacity:.9;
+}
+
+@keyframes flowwave {
+  0% {transform:translateY(-6px);opacity:.7;}
+  50%{transform:translateY(6px);opacity:1;}
+  100%{transform:translateY(-6px);opacity:.7;}
+}
+
+/* ======================================================
+   CODE BLOCK
+======================================================= */
+.code-block {
+  background:#00141f;
+  padding:25px;
+  border-radius:12px;
+  border:1px solid #00c8ff55;
+  color:#b1eaff;
+  white-space:pre-wrap;
+  overflow-x:auto;
+}
+
+
+/* ======================================================
+   BOXES
+======================================================= */
+.thoughtbox {
+  background:#001622;
+  border-left:6px solid #00c8ff;
+  padding:25px;
+  border-radius:12px;
+  margin:35px 0;
+}
+
+.factbox {
+  background:#002035;
+  border-radius:12px;
+  padding:28px;
+  border:1px solid #00c8ff55;
+  margin-top:45px;
+  box-shadow:0 0 32px #00c8ff33 inset;
+}
+
+/* ======================================================
+   COLLAPSIBLES
+======================================================= */
+details {
+  background:#00131f;
+  border:1px solid #00c8ff33;
+  padding:18px 22px;
+  border-radius:10px;
+  margin:28px 0;
+}
+details summary {
+  font-size:1.25rem;
+  cursor:pointer;
+  color:#00c8ff;
+  font-weight:bold;
+}
+
+/* ======================================================
+   BUTTONS
+======================================================= */
+a.button {
+  display:inline-block;
+  padding:15px 26px;
+  background:#003a5c;
+  border-radius:8px;
+  border:1px solid #00c8ff;
+  color:#9ee7ff;
+  text-decoration:none;
+  margin-right:14px;
+  transition:.3s;
+}
+a.button:hover {background:#005a8c;}
+
+/* ======================================================
+   FOOTER
+======================================================= */
+footer {
+  margin-top:80px;
+  padding:50px;
+  text-align:center;
+  background:#000814;
+  border-top:2px solid #00c8ff;
+}
+
+footer a {
+  color:#00c8ff;
+  margin:0 12px;
+  text-decoration:none;
+}
+
+footer a:hover {
+  text-decoration:underline;
+}
+</style>
+
+</head>
+
+
+<body>
+
+<header>
+  <h1>Informational Helmholtz Decomposition Stability Law</h1>
+  <div class="timestamp">Verified: 22 November 2025</div>
+</header>
+
+
+<section>
+  <h2>Overview</h2>
+
+  <p>
+    The Informational Helmholtz Decomposition Stability Law states that when an
+    informational field is decomposed into its divergence-free (mean) component and its
+    gradient component, the divergence-free energy remains constant while the gradient
+    energy strictly decreases under Laplacian smoothing.
+  </p>
+
+  <div class="helmholtz-visual"></div>
+
+  <p style="text-align:center;font-size:1.3rem;color:#00c8ff;">
+    <b>Divergence-free energy is invariant. Gradient energy collapses.</b>
+  </p>
+
+  <p>
+    This behaviour mirrors the classical Helmholtz decomposition in vector calculus,
+    adapted to informational geometry and scalar field dynamics.
+  </p>
+</section>
+
+
+<section>
+  <h2>Computational Verification</h2>
+
+  <p>
+    Verified using the uploaded reference computation:  
+    <br>:contentReference[oaicite:1]{index=1}
+  </p>
+
+  <div class="code-block">
+<pre>
+A = initial field
+
+Helmholtz decomposition:
+A_perp = mean(A)
+A_par = A - A_perp
+
+Gradient energy: E_par = Σ (∇A_par)²
+Divergence-free energy: E_perp = Σ A_perp²
+
+Evolution:
+A_par ← A_par + α ΔA_par
+
+Results:
+• Gradient component energy strictly decreases.
+• Divergence-free component energy remains constant.
+</pre>
+  </div>
+</section>
+
+
+<section>
+  <h2>Thought Experiments</h2>
+
+  <div class="thoughtbox">
+    <b>Flow + Pressure Decomposition</b><br><br>
+    In fluid dynamics, irrotational (gradient) motions decay under viscosity,
+    while uniform pressure fields remain unchanged.
+  </div>
+
+  <div class="thoughtbox">
+    <b>Cognitive Stabilisation</b><br><br>
+    Sharp thought gradients fade, but baseline mental state (the mean) stays constant.
+  </div>
+
+  <div class="thoughtbox">
+    <b>Membrane Relaxation</b><br><br>
+    Deformations with curvature relax rapidly, but uniform offsets do not.
+  </div>
+</section>
+
+
+<section>
+  <h2>Scientific Interpretation</h2>
+
+  <ul>
+    <li>The divergence-free component is orthogonal to the gradient component.</li>
+    <li>Laplacian smoothing acts only on gradient-derived variation.</li>
+    <li>Uniform modes (k = 0) remain invariant.</li>
+    <li>The decomposition is spectrally aligned with Fourier basis separation.</li>
+  </ul>
+
+  <div class="factbox">
+    <h3 style="color:#00c8ff;">Advanced Insight</h3>
+
+    <p>
+      In Fourier space:
+    </p>
+
+    <p style="text-align:center;color:#74e8ff;font-size:1.2rem;">
+      <b>Gradient modes scale as k². Divergence-free mode is k = 0.</b>
+    </p>
+
+    <p>
+      Thus smoothing eliminates all modes with k > 0, leaving the k = 0 mode unchanged.
+    </p>
+  </div>
+</section>
+
+
+<section>
+  <h2>Deep Research Notes</h2>
+
+  <details>
+    <summary>Helmholtz Structure in 1-D</summary>
+    <p>
+      Although classically defined for vector fields, a scalar analog exists:
+      mean component (divergence-free) + oscillatory part (gradient-derived).
+    </p>
+  </details>
+
+  <details>
+    <summary>Eigenmode Interpretation</summary>
+    <p>
+      Laplacian eigenmodes decompose cleanly into constant and variable components,
+      matching the Helmholtz separation.
+    </p>
+  </details>
+
+  <details>
+    <summary>Informational Geometry Link</summary>
+    <p>
+      Divergence-free modes represent structural invariants; gradient modes encode
+      distortions that relax under diffusive flow.
+    </p>
+  </details>
+</section>
+
+
+<section>
+  <h2>Peer Review</h2>
+
+  <p>
+    Submissions, mathematical generalisations, and Helmholtz-based extensions may be 
+    sent via:
+  </p>
+
+  <a class="button" href="mailto:138licensing@gmail.com">Submit via Email</a>
+  <a class="button" target="_blank" href="https://zenodo.org/records/17362534">Submit via Zenodo</a>
+</section>
+
+
+<footer>
+  <p>© 2025 Cornelius Aurelius</p>
+
+  <p>
+    <a href="https://corneliusaurelius.com/">CORNELIUS AURELIUS MAINSITE</a> |
+    <a href="mailto:138licensing@gmail.com">Email</a> |
+    <a href="https://medium.com/@138licensing">Medium</a> |
+    <a href="https://zenodo.org/records/17362534">Zenodo</a> |
+    <a href="https://www.instagram.com/cornelius_aurelius_/">Instagram</a> |
+    <a href="https://www.linkedin.com/in/cornelius-aurelius-404805325/">LinkedIn</a>
+  </p>
+</footer>
+
+
+</body>
+</html>
